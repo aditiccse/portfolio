@@ -1,0 +1,15 @@
+Prettier changed my editing experience the most by automatically formatting my code.
+Python and Java extensions helped me write and run programs easily.
+Prettier mainly improves code formatting and readability.
+GitLens helps to understand code history and previous changes.
+Live Share is mainly useful for collaboration with other students.
+I would keep Prettier enabled for most projects.
+I would also use GitLens to track changes and commits.
+Python and Java extensions are useful only when working with those languages.
+I faced some difficulty understanding GitLens features during the activity.
+I also needed to understand the before-and-after formatting in Prettier.
+During Live Share, at first I was unable to share my screen/session with my partner.
+I had some difficulty starting the Live Share collaboration.
+After solving the issue, I was able to collaborate with my partner successfully.
+Live Share was more interactive because we could work on the same file.
+We could see each other's cursor and changes in real time.
